@@ -6,12 +6,12 @@
   "customManagers": [
     {
       "customType": "regex",
-      "fileMatch": [
-        "^netlify\\.toml$",
-        "^statichost\\.yml$",
-        "^\\.do/app\\.ya?ml$",
-        "^\\.gitlab-ci\\.ya?ml$",
-        "^\\.github/workflows/.*\\.ya?ml$"
+      "managerFilePatterns": [
+        "/^netlify\\.toml$/",
+        "/^statichost\\.yml$/",
+        "/^\\.do/app\\.ya?ml$/",
+        "/^\\.gitlab-ci\\.ya?ml$/",
+        "/^\\.github/workflows/.*\\.ya?ml$/"
       ],
       "matchStrings": [
         "image:\\s*hugomods/hugo:['\"]?(?<currentValue>[0-9.]+)['\"]?",
