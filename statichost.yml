@@ -1,4 +1,4 @@
 ---
-image: hugomods/hugo:0.173.1
+image: hugomods/hugo:0.173.2
 command: hugo
 public: public
