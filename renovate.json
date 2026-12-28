@@ -9,6 +9,7 @@
       "managerFilePatterns": [
         "/^netlify\\.toml$/",
         "/^statichost\\.yml$/",
+        "/^wrangler\\.toml$/",
         "/^\\.do/app\\.ya?ml$/",
         "/^\\.gitlab-ci\\.ya?ml$/",
         "/^\\.github/workflows/.*\\.ya?ml$/"
